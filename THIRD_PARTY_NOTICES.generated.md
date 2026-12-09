@@ -6731,7 +6731,7 @@ Declared license: MIT
 
 Packages:
 
-- ws@8.22.1 (node_modules/ws)
+- ws@8.23.1 (node_modules/ws)
 
 ```text
 Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com>
@@ -8901,7 +8901,7 @@ Declared license: BSD-2-Clause
 
 Packages:
 
-- terser@5.50.0 (node_modules/terser)
+- terser@5.51.4 (node_modules/terser)
 
 ```text
 Copyright 2012-2018 (c) Mihai Bazon <mihai.bazon@gmail.com>
@@ -14641,10 +14641,10 @@ Declared license: MIT
 
 Packages:
 
-- ws@7.5.13 (node_modules/@react-native/dev-middleware/node_modules/ws)
-- ws@7.5.13 (node_modules/metro/node_modules/ws)
-- ws@7.5.13 (node_modules/react-devtools-core/node_modules/ws)
-- ws@7.5.13 (node_modules/react-native/node_modules/ws)
+- ws@7.5.14 (node_modules/@react-native/dev-middleware/node_modules/ws)
+- ws@7.5.14 (node_modules/metro/node_modules/ws)
+- ws@7.5.14 (node_modules/react-devtools-core/node_modules/ws)
+- ws@7.5.14 (node_modules/react-native/node_modules/ws)
 
 ```text
 The MIT License (MIT)
