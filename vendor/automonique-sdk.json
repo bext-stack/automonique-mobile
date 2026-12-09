@@ -2,9 +2,9 @@
   "package": "@automonique/sdk",
   "version": "0.1.0",
   "sourceRepository": "https://github.com/bext-stack/automonique",
-  "sourceCommit": "c7cf1ba4304bc2585a0582d232a238f4a6c0f199",
+  "sourceCommit": "8718c0c68f641edb5efc920de689773b33988876",
   "schemaDigest": "sha256:6a318a0d326331946929ae497cf0aed2bde800156f51d482f3b7ab2a28af8550",
   "aggregateSchemaDigest": "sha256:5ec6010cfdab8673eb5e9159f3f3705a5436b31ac182e2510a2431cc2a8c087e",
   "archive": "automonique-sdk-0.1.0.tgz",
-  "archiveSha256": "4c74943476385d95a59be0015a744681cdf9dce2ecb69e973e971c50a62fbbe7"
+  "archiveSha256": "c519a10448d5c9158e22831c68882e474cdc8be5571c414b098573fcbb0a6855"
 }
