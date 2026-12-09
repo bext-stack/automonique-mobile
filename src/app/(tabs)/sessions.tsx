@@ -8,6 +8,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { Screen } from '@/components/screen';
 import { SessionCard } from '@/components/session-card';
+import { SessionSearchPanel } from '@/components/session-search-panel';
 import type { SessionSummary } from '@/core/types';
 import { useMobile } from '@/providers/mobile-provider';
 import { usePalette } from '@/theme/palette';
@@ -25,14 +26,26 @@ function matchesFilter(
   return session.state === filter;
 }
 
+function matchesQuery(session: SessionSummary, query: string): boolean {
+  const trimmed = query.trim().toLowerCase();
+  if (trimmed.length === 0) return true;
+  return (
+    session.title.toLowerCase().includes(trimmed) ||
+    session.target.coordinate.id.toLowerCase().includes(trimmed) ||
+    session.state.toLowerCase().includes(trimmed)
+  );
+}
+
 export default function SessionsScreen() {
   const { t } = useLanguage();
 
   const { snapshot } = useMobile();
   const palette = usePalette();
   const [filter, setFilter] = useState<SessionFilter>('all');
-  const filtered = snapshot.sessions.filter((session) =>
-    matchesFilter(session, filter),
+  const [searchQuery, setSearchQuery] = useState('');
+  const filtered = snapshot.sessions.filter(
+    (session) =>
+      matchesFilter(session, filter) && matchesQuery(session, searchQuery),
   );
 
   return (
@@ -63,6 +76,8 @@ export default function SessionsScreen() {
           </Text>
         </Pressable>
       </Link>
+      <SessionSearchPanel onQueryChange={setSearchQuery} query={searchQuery} />
+
       <View accessibilityRole="tablist" style={styles.filters}>
         {(['all', 'active', 'waiting', 'completed'] as const).map((value) => (
           <Pressable
